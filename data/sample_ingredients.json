@@ -1,0 +1,22 @@
+[
+  {"name": "水", "inci": "Aqua", "report_code": "RPT-001", "purpose": "溶剂", "suppliers": "通用", "price_range": "0.001元/g"},
+  {"name": "甘油", "inci": "Glycerin", "report_code": "RPT-002", "purpose": "保湿剂", "suppliers": "宝洁化工/广州花安堂", "price_range": "0.02元/g"},
+  {"name": "透明质酸钠", "inci": "Sodium Hyaluronate", "report_code": "RPT-003", "purpose": "保湿剂/皮肤调理剂", "suppliers": "华熙生物/福瑞达", "price_range": "1.5-3.0元/g"},
+  {"name": "烟酰胺", "inci": "Niacinamide", "report_code": "RPT-004", "purpose": "美白/皮肤调理", "suppliers": "龙沙/帝斯曼", "price_range": "0.6-1.2元/g"},
+  {"name": "角鲨烷", "inci": "Squalane", "report_code": "RPT-005", "purpose": "润肤剂/皮肤屏障修复", "suppliers": "Amyris/日本日油", "price_range": "1.8-3.5元/g"},
+  {"name": "玻色因", "inci": "Pro-Xylane", "report_code": "RPT-006", "purpose": "抗衰/紧致", "suppliers": "欧莱雅专利到期后国产替代（华熙/蓝月亮）", "price_range": "5.0-12.0元/g"},
+  {"name": "维A醇(视黄醇)", "inci": "Retinol", "report_code": "RPT-007", "purpose": "抗衰/促进胶原蛋白", "suppliers": "巴斯夫/帝斯曼", "price_range": "8.0-15.0元/g"},
+  {"name": "神经酰胺NP", "inci": "Ceramide NP", "report_code": "RPT-008", "purpose": "皮肤屏障修复", "suppliers": "德国赢创/日本高砂", "price_range": "4.0-8.0元/g"},
+  {"name": "水杨酸", "inci": "Salicylic Acid", "report_code": "RPT-009", "purpose": "去角质/控油", "suppliers": "巴斯夫/默克", "price_range": "0.5-1.0元/g"},
+  {"name": "维生素E(生育酚)", "inci": "Tocopherol", "report_code": "RPT-010", "purpose": "抗氧化剂", "suppliers": "帝斯曼/巴斯夫", "price_range": "2.0-4.0元/g"},
+  {"name": "二裂酵母发酵产物滤液", "inci": "Bifida Ferment Lysate", "report_code": "RPT-011", "purpose": "皮肤调理/修护", "suppliers": "德国CLR/国产替代", "price_range": "3.0-6.0元/g"},
+  {"name": "聚二甲基硅氧烷", "inci": "Dimethicone", "report_code": "RPT-012", "purpose": "肤感调节剂", "suppliers": "道康宁/瓦克", "price_range": "0.03-0.05元/g"},
+  {"name": "鲸蜡硬脂醇", "inci": "Cetearyl Alcohol", "report_code": "RPT-013", "purpose": "乳化稳定剂", "suppliers": "巴斯夫/禾大", "price_range": "0.03-0.06元/g"},
+  {"name": "黄原胶", "inci": "Xanthan Gum", "report_code": "RPT-014", "purpose": "增稠剂", "suppliers": "CP Kelco/梅花生物", "price_range": "0.05-0.10元/g"},
+  {"name": "苯氧乙醇", "inci": "Phenoxyethanol", "report_code": "RPT-015", "purpose": "防腐剂", "suppliers": "巴斯夫/托尔", "price_range": "0.10-0.20元/g"},
+  {"name": "乙基己基甘油", "inci": "Ethylhexylglycerin", "report_code": "RPT-016", "purpose": "保湿剂/防腐增效", "suppliers": "舒美/德之馨", "price_range": "0.30-0.50元/g"},
+  {"name": "氧化铁红", "inci": "CI 77491", "report_code": "RPT-017", "purpose": "着色剂", "suppliers": "森馨/巴斯夫", "price_range": "0.10-0.30元/g"},
+  {"name": "二氧化钛", "inci": "Titanium Dioxide", "report_code": "RPT-018", "purpose": "物理防晒剂/遮盖剂", "suppliers": "科莱恩/默克", "price_range": "0.15-0.40元/g"},
+  {"name": "霍霍巴籽油", "inci": "Simmondsia Chinensis Seed Oil", "report_code": "RPT-019", "purpose": "润肤剂", "suppliers": "Desert Whale/法国Lessonia", "price_range": "0.50-1.00元/g"},
+  {"name": "泛醇(维生素B5)", "inci": "Panthenol", "report_code": "RPT-020", "purpose": "保湿/舒缓", "suppliers": "巴斯夫/帝斯曼", "price_range": "0.80-1.50元/g"}
+]
